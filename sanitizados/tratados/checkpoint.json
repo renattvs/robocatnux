@@ -1,0 +1,37 @@
+{
+  "execucao_id": "exec_20260630_183606",
+  "arquivo_atual": "[Finalizado]  TOTVS Fluig _ My Approval - Eduardo Marchetti (1).xlsx",
+  "indice_arquivo_atual": 9,
+  "total_arquivos": 9,
+  "lista_arquivos": [
+    "CROSS SEGMENTOS _ TOTVS Backoffice (Linha Protheus) - Djalma.xlsx",
+    "TOTVS AGRO  _ TOTVS Agro Bioenergia _ Mauro_Evandro.xlsx",
+    "TOTVS Distribuição _ Linha Winthor - Wesley Ferreira.xlsx",
+    "TOTVS RH _ TOTVS RH (Linha RM), TOTVS Folha de Pagamento - Wendel Alves_Gabriele Gonçalves.xlsx",
+    "TOTVS RH _ TOTVS RH Ponto Eletrônico (Linha Velti) _ Matheus Von Kruger.xlsx",
+    "Techfin _ Antecipa, +Prazo, Recebe+, Conta Digital, Consignado - Alex Simão.xlsx",
+    "Tecnologia _ Plataforma TOTVSTEC - Guilherme Neres_Rodrigo Santiago.xlsx",
+    "[Finalizad] Cross Segmentos _ TOTVS Processos FIscais.xlsx",
+    "[Finalizado]  TOTVS Fluig _ My Approval - Eduardo Marchetti (1).xlsx"
+  ],
+  "arquivos_concluidos": [
+    "CROSS SEGMENTOS _ TOTVS Backoffice (Linha Protheus) - Djalma.xlsx",
+    "TOTVS AGRO  _ TOTVS Agro Bioenergia _ Mauro_Evandro.xlsx",
+    "TOTVS Distribuição _ Linha Winthor - Wesley Ferreira.xlsx",
+    "TOTVS RH _ TOTVS RH (Linha RM), TOTVS Folha de Pagamento - Wendel Alves_Gabriele Gonçalves.xlsx",
+    "TOTVS RH _ TOTVS RH Ponto Eletrônico (Linha Velti) _ Matheus Von Kruger.xlsx",
+    "Techfin _ Antecipa, +Prazo, Recebe+, Conta Digital, Consignado - Alex Simão.xlsx",
+    "Tecnologia _ Plataforma TOTVSTEC - Guilherme Neres_Rodrigo Santiago.xlsx",
+    "[Finalizad] Cross Segmentos _ TOTVS Processos FIscais.xlsx",
+    "[Finalizado]  TOTVS Fluig _ My Approval - Eduardo Marchetti (1).xlsx"
+  ],
+  "subpasta_atual": "raiz",
+  "aba_atual": "(Catálogo Use Aqui)",
+  "linha_atual": 3,
+  "ultima_linha_valida": 5142,
+  "ultimo_id_processado": 3147,
+  "arquivos_pendentes": 0,
+  "status_execucao": "concluido",
+  "mensagem_status": "Todos os arquivos foram processados com sucesso.",
+  "data_hora_checkpoint": "2026-06-30T18:36:25.241064"
+}
